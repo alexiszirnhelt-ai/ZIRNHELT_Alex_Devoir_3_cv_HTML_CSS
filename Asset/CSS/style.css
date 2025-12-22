@@ -1,25 +1,35 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
-@font-face{
+@font-face {
     font-family: "Raleway";
     src: url('../Font/Raleway-Italic-VariableFont_wght.woff');
     src: url('../Font/Raleway-VariableFont_wght.woff');
     
 }
 
-body{
+body {
     background-color: #f5f5f5;
 }
 
-header{
+/* header */
+header {
     background-color: #17abb3;
     color: #ffffff;
     font-family: Lato, sans-serif;
 }
 
-main{
+/* main */
+main {
     font-family: Lato, sans-serif;
 }
+.main-content {
+    background-color: #ffffff;
+}
+.sidebar {
+    background-color: #e3e3e3;
+}
 
-footer{
+/* footer */
+footer {
     font-family: "Raleway", sans-serif;
+    background-color: #17abb3;
 }
