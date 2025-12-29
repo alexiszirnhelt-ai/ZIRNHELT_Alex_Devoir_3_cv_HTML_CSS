@@ -1,0 +1,22 @@
+/* footer */
+footer {
+    background-color: #17abb3;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+footer img {
+    width: 28px;
+    margin: 0 6px;
+    vertical-align: middle;
+}
+footer p{
+    margin: 8px 0 0;
+    font-size: 12px;
+    opacity: 1;
+}
+.footer-icons :hover{
+    opacity: 0.6;
+}
